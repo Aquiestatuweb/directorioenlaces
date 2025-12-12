@@ -1,0 +1,18 @@
+{
+  "name": "directorio-enlaces",
+  "version": "1.0.0",
+  "description": "Directorio de Enlaces - Aplicación web para organizar URLs por categorías",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "directorio",
+    "enlaces",
+    "urls",
+    "categorias"
+  ],
+  "author": "",
+  "license": "MIT"
+}

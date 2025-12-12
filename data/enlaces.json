@@ -1,0 +1,79 @@
+{
+  "categorias": [
+    {
+      "id": 1,
+      "nombre": "Tecnología",
+      "icono": "💻"
+    },
+    {
+      "id": 2,
+      "nombre": "Noticias",
+      "icono": "📰"
+    },
+    {
+      "id": 3,
+      "nombre": "Educación",
+      "icono": "📚"
+    },
+    {
+      "id": 4,
+      "nombre": "Entretenimiento",
+      "icono": "🎮"
+    },
+    {
+      "id": 5,
+      "nombre": "Redes Sociales",
+      "icono": "👥"
+    }
+  ],
+  "enlaces": [
+    {
+      "id": 1,
+      "titulo": "GitHub",
+      "url": "https://github.com",
+      "descripcion": "Plataforma de desarrollo colaborativo para alojar proyectos utilizando el sistema de control de versiones Git",
+      "categoriaId": 1,
+      "fechaCreacion": "2025-12-12T09:00:00Z"
+    },
+    {
+      "id": 2,
+      "titulo": "Stack Overflow",
+      "url": "https://stackoverflow.com",
+      "descripcion": "Comunidad de programadores donde puedes hacer y responder preguntas técnicas",
+      "categoriaId": 1,
+      "fechaCreacion": "2025-12-12T09:15:00Z"
+    },
+    {
+      "id": 3,
+      "titulo": "El País",
+      "url": "https://elpais.com",
+      "descripcion": "Periódico español con noticias nacionales e internacionales",
+      "categoriaId": 2,
+      "fechaCreacion": "2025-12-12T09:30:00Z"
+    },
+    {
+      "id": 4,
+      "titulo": "Coursera",
+      "url": "https://www.coursera.org",
+      "descripcion": "Plataforma de educación en línea con cursos de universidades de todo el mundo",
+      "categoriaId": 3,
+      "fechaCreacion": "2025-12-12T09:45:00Z"
+    },
+    {
+      "id": 5,
+      "titulo": "Khan Academy",
+      "url": "https://www.khanacademy.org",
+      "descripcion": "Educación gratuita de calidad mundial para cualquier persona, en cualquier lugar",
+      "categoriaId": 3,
+      "fechaCreacion": "2025-12-12T10:00:00Z"
+    },
+    {
+      "id": 6,
+      "titulo": "YouTube",
+      "url": "https://www.youtube.com",
+      "descripcion": "Plataforma de vídeos en línea donde los usuarios pueden subir, ver y compartir vídeos",
+      "categoriaId": 4,
+      "fechaCreacion": "2025-12-12T10:15:00Z"
+    }
+  ]
+}
